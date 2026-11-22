@@ -27,7 +27,7 @@
 
 应用到前台时启动全部传感器，进入后台就全部停掉；每一项都先问有没有、有没有权限再用，缺了不会崩溃。
 
-- 包名：`com.anzupop.com.ios.sensorcheck`
+- 包名：`com.anzupop.ios.sensorcheck`
 - 最低 iOS 15.0，iPhone，竖屏
 - 只用 Objective-C 和系统框架，一个 `main.m`，没有 storyboard、asset catalog
 - 图标由 `mkicon.py` 生成（纯 Python）
