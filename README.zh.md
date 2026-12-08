@@ -44,8 +44,8 @@ CC=xnu-clang SDK=$THEOS/sdks/iPhoneOS16.5.sdk ./build.sh     # 一个面向 iOS�
 
 产物是 `build/SensorCheck.ipa`。环境光没有公开 API：应用要有 `com.apple.private.hid.client.event-monitor` 这项授权才看得到
 光线传感器的 HID 服务，所以 PATH 上有 `ldid` 时 `build.sh` 用 `Entitlements.plist` 给程序签上这一项。没有 `ldid`
-（GitHub Actions 上没有）就保留链接器给的签名，在移植上光线那一行用退路。每次推送 GitHub Actions 都在 macOS 上编一次
-（作为那次运行的产物保存）；打 `v<版本>` 标签时发布到 Releases。
+就保留链接器给的签名，在移植上光线那一行用退路。每次推送 GitHub Actions 都在 macOS 上编一次（作为那次运行的产物保存），
+用的是 Homebrew 装的 ProcursusTeam 的 ldid（`ldid-procursus`）；打 `v<版本>` 标签时发布到 Releases。
 
 ## 许可
 

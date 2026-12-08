@@ -49,9 +49,9 @@ CC=xnu-clang SDK=$THEOS/sdks/iPhoneOS16.5.sdk ./build.sh     # a clang that targ
 
 The IPA is `build/SensorCheck.ipa`. Ambient light has no public API: the app needs the entitlement
 `com.apple.private.hid.client.event-monitor` to see the light sensor's HID service, so with `ldid` on the PATH
-`build.sh` signs the program with `Entitlements.plist`. Without `ldid` (GitHub Actions has none) it keeps the linker's
-signature, and on the port the light row uses the fallback. GitHub Actions builds it on macOS on every push (the run's
-artifact); a tag `v<version>` publishes it on Releases.
+`build.sh` signs the program with `Entitlements.plist`. Without `ldid` it keeps the linker's signature, and on the port
+the light row uses the fallback. GitHub Actions builds it on macOS on every push (the run's artifact), with
+ProcursusTeam's ldid from Homebrew (`ldid-procursus`); a tag `v<version>` publishes it on Releases.
 
 ## Licence
 
